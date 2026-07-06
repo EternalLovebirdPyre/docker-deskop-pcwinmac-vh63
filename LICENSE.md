@@ -1,4 +1,4 @@
-# 
+# Exclusif Docker Desktop flux de travail pour Mac OS | Premium Docker Desktop flux de travail pour PC Windows. Avec terminal intégré et intégration du terminal — optimisé pour des performances maximales sur chaque plateforme.
 
 
 
